@@ -17,3 +17,11 @@ We'll work through the page one section at a time. Replace placeholder blocks wi
 
 ## Publishing
 Keep this repository private while drafting. Do not enable public GitHub Pages or change repository visibility until the site is approved for launch.
+
+## Fonts
+DM Sans, DM Mono and Space Grotesk are served from `fonts/` (no Google Fonts requests).
+All three are under the SIL Open Font License 1.1; the licences are in `fonts/LICENSE-*.txt`.
+
+## Before launch
+- Check the sharing-preview addresses in `index.html` (`og:url`, `og:image`) match the real GitHub Pages address.
+- Put the YouTube channel link in the footer (marked TODO).
