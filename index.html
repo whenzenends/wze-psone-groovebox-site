@@ -148,17 +148,12 @@
           <h2>A small Pico<br><em>opens the door.</em></h2>
           <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on PicoMemcard_RP2040-Zero and used its data connections. The Pico connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
           <p class="body-copy"><strong>One change from PicoMemcard:</strong> I moved the PSone's 3.3 V wire from the board's 3V3 pin to its 5V pin. That way the board's USB-C socket also carries power, so a MIDI keyboard can plug straight into it. The keyboard gets 3.3 V, not the usual 5 V: that works for my Pico-based keyboard, but many keyboards need 5 V. MIDI can also come in on a 3-wire serial link instead.</p>
-          <p class="body-copy">I'll add a photo of my board and mark the connections I used. Please follow the project documentation and check every connection before powering anything.</p>
+          <p class="body-copy">A labelled wiring diagram will follow. Until then, please follow the PicoMemcard documentation and check every connection before powering anything.</p>
           <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Never plug the board into a computer while it is wired to the PSone: the computer's 5 V would reach the console's 3.3 V supply. Disconnect the PSone 3.3 V and ground wires before flashing. A MIDI keyboard on the USB-C socket is fine.</span></div>
           <p class="body-copy">I have only tested this hardware and software combination with my own PSone motherboard, my RP2040-Zero board and the MIDI keyboard I built around an RP2350. That keyboard uses the same logic voltage in my setup. Compatibility with other boards, consoles or MIDI devices is not yet confirmed.</p>
         </div>
         <div class="hardware-visual">
-          <div class="photo-placeholder hardware-photo">
-            <span class="placeholder-cross">＋</span>
-            <strong>RP2040-ZERO BOARD PHOTO</strong>
-            <span>My board with the connections I used marked</span>
-          </div>
-          <div class="caption-line">BASED ON PICOMEMCARD_RP2040-ZERO</div>
+          <figure class="media-figure"><img src="images/rp2040-zero-in-psone.jpg" alt="The RP2040-Zero board on a memory-card plug in the PSone's front slot, with jumper wires for the data lines and the power pair" loading="lazy"><figcaption>MY RP2040-ZERO IN THE PSONE'S MEMORY-CARD SLOT. BASED ON PICOMEMCARD_RP2040-ZERO</figcaption></figure>
           <figure class="media-figure board-under"><img src="images/psone-board-underside.jpg" alt="The underside of the PSone main board at the controller and memory-card connectors" loading="lazy"><figcaption>THE PSONE BOARD FROM BELOW, AT THE MEMORY-CARD CONNECTOR</figcaption></figure>
         </div>
       </section>
