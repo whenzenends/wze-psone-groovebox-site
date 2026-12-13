@@ -91,7 +91,7 @@
             </div>
           </div>
           <div class="bench-row">
-            <figure class="media-figure"><img src="images/first-boot-unirom.jpg" alt="A laptop screen showing Unirom booted on the PSone from the RP2040 memory card" loading="lazy"><figcaption>FIRST BOOT FROM THE PICO: UNIROM RUNNING ON THE PSONE</figcaption></figure>
+            <figure class="media-figure"><img src="images/first-boot-unirom.jpg" alt="A laptop screen showing Unirom booted on the PSone from the RP2040 memory card" loading="lazy"><figcaption>FIRST BOOT FROM THE RP2040-ZERO: UNIROM RUNNING ON THE PSONE</figcaption></figure>
             <figure class="media-figure"><img src="images/screen-intro.png" class="screen" alt="The WhenZenEnds intro screen of WZE Groovebox on the TV" loading="lazy"><figcaption>THE WZE INTRO, DRAWN AND SCORED BY THE PS1 ITSELF</figcaption></figure>
           </div>
           <figure class="media-figure setup-figure"><img src="images/psone-board-top.jpg" alt="The PSone SCPH-102 main board, with the two controller and memory-card connectors at the front" loading="lazy"><figcaption>THE PSONE (SCPH-102) MAIN BOARD: CPU, GPU AND THE SPU SOUND CHIP</figcaption></figure>
@@ -106,7 +106,7 @@
           <div class="sound-grid">
             <div class="sound-statement">
               <p class="large-copy">The PlayStation's reverb is more than an effect. It's part of the instrument's voice.</p>
-              <p class="body-copy">No filter, a small sound memory, ten fixed reverb spaces: those limits are the palette, the way four channels are the palette of a Game Boy.</p>
+              <p class="body-copy">No filter, a small sound memory, nine classic reverb presets: those limits are the palette, the way four channels are the palette of a Game Boy.</p>
               <p class="body-copy">The PS1's built-in reverb is a big part of WZE's sound, but I don't want to treat it as a fixed effect. I've adapted the way it's used in the groovebox, and I want to keep exploring how its settings and controls can change—making new spaces, textures and possibilities while keeping that unmistakable PlayStation character.</p>
             </div>
             <div class="sound-card">
@@ -140,11 +140,11 @@
         <div class="hardware-copy">
           <p class="eyebrow">THE RP2040-ZERO CONNECTION</p>
           <h2>A small Pico<br><em>opens the door.</em></h2>
-          <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on PicoMemcard_RP2040-Zero and used its data connections. The Pico connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
+          <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on its RP2040-Zero version and used its data connections. The board connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
           <p class="body-copy"><strong>One change from PicoMemcard:</strong> I moved the PSone's 3.3 V wire from the board's 3V3 pin to its 5V pin. That way the board's USB-C socket also carries power, so a MIDI keyboard can plug straight into it. The keyboard gets 3.3 V, not the usual 5 V: that works for my Pico-based keyboard, but many keyboards need 5 V. MIDI can also come in on a 3-wire serial link instead.</p>
           <p class="body-copy">The diagram below shows every connection I made. Please also read the PicoMemcard documentation, and check every connection with a meter before powering anything.</p>
-          <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Never plug the board into a computer while it is wired to the PSone: the computer's 5 V would reach the console's 3.3 V supply. Disconnect the PSone 3.3 V and ground wires before flashing. A MIDI keyboard on the USB-C socket is fine.</span></div>
-          <p class="body-copy">I have only tested this hardware and software combination with my own PSone motherboard, my RP2040-Zero board and the MIDI keyboard I built around an RP2350. That keyboard uses the same logic voltage in my setup. Compatibility with other boards, consoles or MIDI devices is not yet confirmed.</p>
+          <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Never plug the board into a computer while it is wired to the PSone: the computer's 5 V would reach the console's 3.3 V supply. Disconnect the PSone wires (at least the 3.3 V wire) before flashing. A MIDI keyboard on the USB-C socket is fine.</span></div>
+          <p class="body-copy">I have only tested this with my own PSone (SCPH-102, PAL, BIOS 4.5), my RP2040-Zero and the MIDI keyboard I built around a Pico 2, which runs happily on 3.3 V. Other consoles, boards and MIDI keyboards are not confirmed yet.</p>
         </div>
         <div class="hardware-visual">
           <figure class="media-figure"><img src="images/rp2040-zero-in-psone.jpg" alt="The RP2040-Zero board sitting outside the PSone, its wires running inside to the back of the memory-card slot" loading="lazy"><figcaption>MY RP2040-ZERO: SOLDERED INSIDE TO THE BACK OF THE MEMORY-CARD SLOT, BOARD KEPT OUTSIDE FOR EASY ACCESS</figcaption></figure>
@@ -171,21 +171,25 @@
           <div class="build-layout">
             <p class="large-copy">WZE is for people interested in electronic music, PlayStation hardware, sound design and experimental instruments.</p>
             <div class="draft-copy">
-              <span class="placeholder-label">EVERYTHING IS ON GITHUB</span>
+              <span class="placeholder-label">TESTED ON ONE SETUP</span>
+              <p>A PSone SCPH-102 (PAL) with <strong>BIOS 4.5</strong>, an RP2040-Zero in memory-card slot 1 and my own MIDI keyboard. The ready-made card image only works on that BIOS: other consoles need an image built for their BIOS (the steps are in the repo), and are untested. Opening a console and soldering to it is at your own risk.</p>
+              <span class="placeholder-label" style="margin-top:22px">EVERYTHING IS ON GITHUB</span>
               <ul><li><a href="https://github.com/whenzenends/wze-psone-groovebox" target="_blank" rel="noopener noreferrer">Source code and downloads</a></li><li><a href="https://github.com/whenzenends/wze-psone-groovebox/blob/main/hardware/WIRING.md" target="_blank" rel="noopener noreferrer">Wiring guide</a></li><li><a href="https://github.com/whenzenends/wze-psone-groovebox/blob/main/docs/FLASHING.md" target="_blank" rel="noopener noreferrer">Flashing the RP2040-Zero</a></li><li><a href="https://github.com/whenzenends/wze-psone-groovebox/blob/main/ps1/groovebox/README.md" target="_blank" rel="noopener noreferrer">Controls and building the PS1 program</a></li><li><a href="https://github.com/whenzenends/wze-psone-groovebox/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">Licences and credits</a></li></ul>
             </div>
           </div>
           <div class="credits">
             <p class="eyebrow">BUILT ON THE WORK OF</p>
             <ul>
-              <li><a href="https://github.com/brad-lin/FreePSXBoot" target="_blank" rel="noopener noreferrer">FreePSXBoot</a> — starts homebrew from a memory card, no disc or mod chip</li>
-              <li><a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard</a> by dangiu — a Raspberry Pi Pico as a PS1 memory card</li>
-              <li><a href="https://github.com/Lameguy64/PSn00bSDK" target="_blank" rel="noopener noreferrer">PSn00bSDK</a> — the open PS1 programming kit WZE is written with</li>
-              <li><a href="https://github.com/hathach/tinyusb" target="_blank" rel="noopener noreferrer">TinyUSB</a> — USB MIDI on the Pico</li>
-              <li><a href="https://unirom.github.io/" target="_blank" rel="noopener noreferrer">Unirom</a> — used for the first boot tests</li>
+              <li><a href="https://github.com/brad-lin/FreePSXBoot" target="_blank" rel="noopener noreferrer">FreePSXBoot</a> by brad-lin and contributors (with code from <a href="https://github.com/grumpycoders/pcsx-redux" target="_blank" rel="noopener noreferrer">PCSX-Redux</a>): starts homebrew from a memory card, no disc or mod chip</li>
+              <li><a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard</a> by dangiu: a Raspberry Pi Pico as a PS1 memory card; WZE Link is a fork of it</li>
+              <li><a href="https://github.com/Lameguy64/PSn00bSDK" target="_blank" rel="noopener noreferrer">PSn00bSDK</a> by Lameguy64 and contributors: the open PS1 programming kit WZE is written with</li>
+              <li><a href="https://github.com/hathach/tinyusb" target="_blank" rel="noopener noreferrer">TinyUSB</a> by Ha Thach and contributors: USB MIDI on the RP2040-Zero</li>
+              <li><a href="https://psx-spx.consoledev.net/" target="_blank" rel="noopener noreferrer">psx-spx</a> by Martin Korth and contributors: the PS1 hardware documentation</li>
+              <li><a href="https://unirom.github.io/" target="_blank" rel="noopener noreferrer">Unirom</a> by JonathanDotCel and contributors: used for the first boot tests</li>
+              <li>Full list and licences: <a href="https://github.com/whenzenends/wze-psone-groovebox/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">CREDITS.md</a></li>
             </ul>
             </div>
-          <div class="status-strip"><span class="status-dot"></span><strong>PROJECT STATUS</strong><span>Groovebox 1.0 draft — further real-hardware testing and documentation in progress.</span></div>
+          <div class="status-strip"><span class="status-dot"></span><strong>PROJECT STATUS</strong><span>WZE Groovebox 1.0 and WZE Link 0.3: working on my PSone. Saving to the memory card comes next.</span></div>
         </div>
       </section>
     </main>

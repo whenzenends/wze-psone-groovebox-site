@@ -1,27 +1,23 @@
-# WZE — PSone Groovebox website draft
+# WZE PSone Groovebox: website
 
-This repository contains the private, in-progress homepage for WZE.
+The project page for WZE PSone Groovebox: https://whenzenends.github.io/wze-psone-groovebox-site/
 
-## Current state
-- Static responsive homepage scaffold.
-- Draft copy and clearly marked placeholders for photos, video, audio and screenshots.
-- Content is intentionally easy to revise section by section.
-- No GitHub Pages publishing has been configured as part of this draft.
+The code, downloads, wiring and licences are in the code repo:
+https://github.com/whenzenends/wze-psone-groovebox
 
 ## Files
-- `index.html` — page structure and editable copy.
-- `styles.css` — visual design and responsive layout.
+- `index.html`: the page
+- `styles.css`: design and layout
+- `images/`: photos, screenshots, the wiring diagram and the sharing image
+- `fonts/`, `favicon.svg`
 
-## Editing approach
-We'll work through the page one section at a time. Replace placeholder blocks with real media only when it is ready. Keep factual claims aligned with what has been tested on real PSone hardware.
-
-## Publishing
-Keep this repository private while drafting. Do not enable public GitHub Pages or change repository visibility until the site is approved for launch.
+The page is static HTML and CSS, with no tracking. The demo video is embedded from
+youtube-nocookie.com.
 
 ## Fonts
-DM Sans, DM Mono and Space Grotesk are served from `fonts/` (no Google Fonts requests).
+DM Sans, DM Mono and Space Grotesk are served from `fonts/`, so there are no Google Fonts requests.
 All three are under the SIL Open Font License 1.1; the licences are in `fonts/LICENSE-*.txt`.
 
-## Before launch
-- Check the sharing-preview addresses in `index.html` (`og:url`, `og:image`) match the real GitHub Pages address.
-- Put the YouTube channel link in the footer (marked TODO).
+## Licence
+The text, photos and images on this page are © WhenZenEnds; all rights reserved. Not affiliated with or
+endorsed by Sony.
