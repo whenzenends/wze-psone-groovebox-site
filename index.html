@@ -66,10 +66,22 @@
           <p class="eyebrow">NOT A SIMULATION</p>
           <h2>The PlayStation,<br><em>played differently.</em></h2>
           <div class="two-column">
-            <p class="large-copy">The original PlayStation was built to bring game worlds to life through sound. WZE takes that same sound hardware and gives it a new purpose: making music.</p>
+            <p class="large-copy">The PS1 was the only console I had growing up, from six until I was nineteen. Discovering Net Yaroze games on a demo disc felt like magic: ordinary people making games for the PlayStation. The black console and the magazine stories around it seemed like voodoo. I was completely in love with the idea.</p>
             <div class="draft-copy">
-              <span class="placeholder-label">COPY TO WRITE TOGETHER</span>
-              <p>This section will tell the story behind WZE: the idea, the motivation and why the PSone is such an interesting instrument.</p>
+              <p>Years later, I read about people using the PlayStation as an audiophile CD player and wondered what else its audio hardware could do. WZE began as a plan for physical CD-player controls and a small OLED screen; then an RP2040 project changed the direction entirely.</p>
+              <p>I found the smaller PSone, the SCPH-102, a practical place to start. The plan was to use a Pico as a launcher through the memory-card slot, load software into RAM, and bring MIDI into the console. Easy, right?</p>
+              <p>Then I learned how the PlayStation makes sound: it plays samples rather than generating waveforms like the SID or the NES and Game Boy chips. The reverb was the part that stayed with me. That sound reverberated back to my heart.</p>
+              <p>When I was little, a real instrument was out of reach; I saved for a year and a half to buy my first guitar. I remember playing the Music 2000 demo and imagining what it would be like to make music with a PlayStation. WZE grew from that old fascination into a real instrument you can play.</p>
+            </div>
+          </div>
+          <div class="technical-notes">
+            <p class="eyebrow">A FEW THINGS WORTH KNOWING</p>
+            <div class="feature-grid">
+              <article class="feature-card"><h3>Sound and sampling</h3><p>The PlayStation's SPU plays compressed audio samples through 24 hardware voices rather than generating waveforms like a traditional synthesizer. Software can shape pitch, volume, envelopes and effects in real time.</p></article>
+              <article class="feature-card"><h3>Memory and storage</h3><p>The PS1 has separate memory areas for its program, graphics and sound. A standard memory card stores 128 KB in 8 KB blocks; WZE uses the card interface to connect external hardware.</p></article>
+              <article class="feature-card"><h3>The famous reverb</h3><p>The SPU includes a dedicated hardware reverb unit with configurable delay and feedback. Its distinctive space is one of the defining ingredients of WZE's sound.</p></article>
+              <article class="feature-card"><h3>Three specialised parts</h3><p>The CPU runs the program, the GPU handles graphics and the SPU handles audio. Each has its own role and dedicated resources.</p></article>
+              <article class="feature-card"><h3>The RP2040 connection</h3><p>A small RP2040 board connects through the memory-card slot. It bridges MIDI hardware to the PlayStation and helps launch the software.</p></article>
             </div>
           </div>
           <div class="photo-placeholder wide-placeholder">
