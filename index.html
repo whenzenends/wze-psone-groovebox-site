@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11110f">
-  <meta name="description" content="A PlayStation groovebox with MIDI control, built on real PSone hardware.">
+  <meta name="description" content="The PlayStation, played as an instrument: a MIDI groovebox running on a real PSone, with the console's own hardware reverb.">
   <title>WZE — PSone Groovebox</title>
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -25,8 +25,8 @@
       <section class="hero">
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-line"></span> AN EXPERIMENT IN PLAYABLE HARDWARE</p>
-          <h1>A PlayStation<br><em>groovebox with MIDI control.</em></h1>
-          <p class="hero-intro">WZE turns the original Sony PSone into a live electronic instrument. Connect a MIDI keyboard, make sounds, build rhythms and explore the unmistakable character of the PlayStation's own sound hardware.</p>
+          <h1>The PlayStation,<br><em>played as an instrument.</em></h1>
+          <p class="hero-intro">WZE turns the original Sony PSone into a groovebox with MIDI control. Connect a MIDI keyboard, make sounds, build rhythms and explore the unmistakable character of the PlayStation's own sound hardware. No disc and no mod chip: a small board in the memory-card slot starts it all.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#demo">Explore the project <span aria-hidden="true">↘</span></a>
             <a class="text-link" href="#instrument">How it works <span aria-hidden="true">↓</span></a>
@@ -35,12 +35,8 @@
         </div>
         <div class="hero-visual">
           <div class="visual-frame hero-frame">
-            <div class="frame-top"><span>01 / THE MACHINE</span><span>IMAGE PLACEHOLDER</span></div>
-            <div class="image-placeholder">
-              <span class="placeholder-cross">＋</span>
-              <strong>PSone hero photograph</strong>
-              <span>Add your console / studio photo here</span>
-            </div>
+            <div class="frame-top"><span>01 / THE MACHINE</span><span>PSONE SCPH-102</span></div>
+            <figure class="media-figure"><img src="images/psone-board-top.jpg" alt="The PSone SCPH-102 main board held in one hand, with the two controller and memory-card connectors at the front" loading="eager"></figure>
             <div class="frame-bottom"><span>WZE — PSone GROOVEBOX</span><span>FIG. 001</span></div>
           </div>
           <div class="orbit-note">PLAY<br>THE<br>MACHINE</div>
@@ -77,12 +73,15 @@
           <div class="technical-notes">
             <p class="eyebrow">A FEW THINGS WORTH KNOWING</p>
             <div class="feature-grid">
-              <article class="feature-card"><h3>Sound and sampling</h3><p>The PlayStation's SPU plays compressed audio samples through 24 hardware voices rather than generating waveforms like a traditional synthesizer. Software can shape pitch, volume, envelopes and effects in real time.</p></article>
+              <article class="feature-card"><h3>Sound and sampling</h3><p>The PlayStation's SPU plays compressed audio samples through 24 hardware voices rather than generating waveforms like a traditional synthesiser. Software can shape pitch, volume, envelopes and effects in real time.</p></article>
               <article class="feature-card"><h3>Memory and storage</h3><p>The PS1 has separate memory areas for its program, graphics and sound. A standard memory card stores 128 KB in 8 KB blocks; WZE uses the card interface to connect external hardware.</p></article>
               <article class="feature-card"><h3>The famous reverb</h3><p>The SPU includes a dedicated hardware reverb unit with configurable delay and feedback. Its distinctive space is one of the defining ingredients of WZE's sound.</p></article>
-              <article class="feature-card"><h3>Three specialised parts</h3><p>The CPU runs the program, the GPU handles graphics and the SPU handles audio. Each has its own role and dedicated resources.</p></article>
-              <article class="feature-card"><h3>The RP2040 connection</h3><p>A small RP2040 board connects through the memory-card slot. It bridges MIDI hardware to the PlayStation and helps launch the software.</p></article>
+              <article class="feature-card"><h3>The RP2040 connection</h3><p>A small RP2040 board pretends to be a memory card. The console starts WZE from it (thanks to FreePSXBoot, no disc or mod chip needed), then the same board passes MIDI notes into the console.</p></article>
             </div>
+          </div>
+          <div class="bench-row">
+            <figure class="media-figure"><img src="images/first-boot-unirom.jpg" alt="A laptop screen showing Unirom booted on the PSone from the RP2040 memory card" loading="lazy"><figcaption>FIRST BOOT FROM THE PICO: UNIROM RUNNING ON THE PSONE, ON MY LAPTOP SCREEN</figcaption></figure>
+            <figure class="media-figure"><img src="images/screen-intro.png" class="screen" alt="The WhenZenEnds intro screen of WZE Groovebox on the TV" loading="lazy"><figcaption>THE WZE INTRO, DRAWN AND SCORED BY THE PS1 ITSELF</figcaption></figure>
           </div>
           <div class="photo-placeholder wide-placeholder">
             <span class="placeholder-cross">＋</span>
@@ -100,7 +99,8 @@
           <div class="sound-grid">
             <div class="sound-statement">
               <p class="large-copy">The PlayStation's reverb is more than an effect. It's part of the instrument's voice.</p>
-              <p class="body-copy">The PS1’s built-in reverb is a big part of WZE’s sound, but I don’t want to treat it as a fixed effect. I’ve adapted the way it’s used in the groovebox, and I want to keep exploring how its settings and controls can change—making new spaces, textures and possibilities while keeping that unmistakable PlayStation character.</p>
+              <p class="body-copy">No filter, a small sound memory, ten fixed reverb spaces: those limits are the palette, the way four channels are the palette of a Game Boy.</p>
+              <p class="body-copy">The PS1's built-in reverb is a big part of WZE's sound, but I don't want to treat it as a fixed effect. I've adapted the way it's used in the groovebox, and I want to keep exploring how its settings and controls can change—making new spaces, textures and possibilities while keeping that unmistakable PlayStation character.</p>
             </div>
             <div class="sound-card">
               <span class="placeholder-label">AUDIO / VIDEO PLACEHOLDER</span>
@@ -119,12 +119,12 @@
           <h2>A groovebox built<br><em>from the inside out.</em></h2>
           <p class="section-lead">WZE brings sound design, rhythm and performance into one focused instrument.</p>
           <div class="feature-grid">
-            <article class="feature-card"><span class="feature-number">01</span><h3>Sound engines</h3><p>Explore WAVES, 8-BIT and FM-style sounds.</p><span class="placeholder-label">SCREENSHOT TO ADD</span></article>
-            <article class="feature-card"><span class="feature-number">02</span><h3>Drum machine</h3><p>Build patterns with drum sounds, kits and expressive step controls.</p><span class="placeholder-label">SCREENSHOT TO ADD</span></article>
-            <article class="feature-card"><span class="feature-number">03</span><h3>Sequencer</h3><p>Create patterns, explore sequencing modes and work with scales.</p><span class="placeholder-label">SCREENSHOT TO ADD</span></article>
-            <article class="feature-card"><span class="feature-number">04</span><h3>Looper</h3><p>Record, overdub and undo musical phrases as you play.</p><span class="placeholder-label">SCREENSHOT TO ADD</span></article>
-            <article class="feature-card"><span class="feature-number">05</span><h3>Effects</h3><p>Shape sounds with grain-based processing, freeze and PS1 reverb.</p><span class="placeholder-label">SCREENSHOT TO ADD</span></article>
-            <article class="feature-card"><span class="feature-number">06</span><h3>MIDI control</h3><p>Play from a keyboard and map controls to your setup.</p><span class="placeholder-label">SCREENSHOT TO ADD</span></article>
+            <article class="feature-card"><span class="feature-number">01</span><h3>Sound engines</h3><p>Explore WAVES, 8-BIT and FM-style sounds.</p><img class="screen card-shot" src="images/screen-sounds.png" alt="The SOUNDS section: an envelope drawing and the 32 keys, with held notes lit" loading="lazy"></article>
+            <article class="feature-card"><span class="feature-number">02</span><h3>Drum machine</h3><p>Build patterns with drum sounds, kits and expressive step controls.</p><img class="screen card-shot" src="images/screen-drum.png" alt="The DRUM steps page: all eight drums small on top, the kick in big steps below" loading="lazy"></article>
+            <article class="feature-card"><span class="feature-number">03</span><h3>Sequencer</h3><p>Create patterns, explore sequencing modes and work with scales.</p><img class="screen card-shot" src="images/screen-seq.png" alt="The SEQ section: notes on a step grid, playing" loading="lazy"></article>
+            <article class="feature-card"><span class="feature-number">04</span><h3>Looper</h3><p>Record, overdub and undo musical phrases as you play.</p><img class="screen card-shot" src="images/screen-loop.png" alt="The LOOP page: notes placed as they were played across two bars" loading="lazy"></article>
+            <article class="feature-card"><span class="feature-number">05</span><h3>Effects</h3><p>A cloud of grains from the notes you play, sent into the PS1's own reverb, with freeze.</p><img class="screen card-shot" src="images/screen-fx.png" alt="The FX cloud: the reverb rings with a dot for each grain" loading="lazy"></article>
+            <article class="feature-card"><span class="feature-number">06</span><h3>MIDI control</h3><p>Play from any MIDI keyboard: choose its channel, its lowest key and a SHIFT key for the shortcuts.</p><img class="screen card-shot" src="images/screen-midi.png" alt="The SETTINGS MIDI page: channel, key 1, SHIFT and LEARN" loading="lazy"></article>
           </div>
         </div>
       </section>
@@ -133,9 +133,10 @@
         <div class="hardware-copy">
           <p class="eyebrow">THE RP2040-ZERO CONNECTION</p>
           <h2>A small Pico<br><em>opens the door.</em></h2>
-          <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on PicoMemcard_RP2040-Zero and used the same connections. The Pico connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
-          <p class="body-copy">I’ll add a photo of my board and mark the connections I used. Please follow the project documentation and check every connection before powering anything.</p>
-          <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Before flashing the Pico from a PC over USB, disconnect the PSone 3.3 V and ground connections from the board. Do not connect the console wiring while USB is plugged in.</span></div>
+          <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on PicoMemcard_RP2040-Zero and used its data connections. The Pico connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
+          <p class="body-copy"><strong>One change from PicoMemcard:</strong> I moved the PSone's 3.3 V wire from the board's 3V3 pin to its 5V pin. That way the board's USB-C socket also carries power, so a MIDI keyboard can plug straight into it. The keyboard gets 3.3 V, not the usual 5 V: that works for my Pico-based keyboard, but many keyboards need 5 V. MIDI can also come in on a 3-wire serial link instead.</p>
+          <p class="body-copy">I'll add a photo of my board and mark the connections I used. Please follow the project documentation and check every connection before powering anything.</p>
+          <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Never plug the board into a computer while it is wired to the PSone: the computer's 5 V would reach the console's 3.3 V supply. Disconnect the PSone 3.3 V and ground wires before flashing. A MIDI keyboard on the USB-C socket is fine.</span></div>
           <p class="body-copy">I have only tested this hardware and software combination with my own PSone motherboard, my RP2040-Zero board and the MIDI keyboard I built around an RP2350. That keyboard uses the same logic voltage in my setup. Compatibility with other boards, consoles or MIDI devices is not yet confirmed.</p>
         </div>
         <div class="hardware-visual">
@@ -145,6 +146,7 @@
             <span>My board with the connections I used marked</span>
           </div>
           <div class="caption-line">BASED ON PICOMEMCARD_RP2040-ZERO</div>
+          <figure class="media-figure board-under"><img src="images/psone-board-underside.jpg" alt="The underside of the PSone main board at the controller and memory-card connectors" loading="lazy"><figcaption>THE PSONE BOARD FROM BELOW, AT THE MEMORY-CARD CONNECTOR</figcaption></figure>
         </div>
       </section>
 
@@ -157,9 +159,19 @@
             <p class="large-copy">WZE is for people interested in electronic music, PlayStation hardware, sound design and experimental instruments.</p>
             <div class="draft-copy">
               <span class="placeholder-label">LINKS & DETAILS TO ADD</span>
-              <ul><li>Hardware and wiring guide</li><li>Software and setup instructions</li><li>Credits and licence information</li><li>Project source code</li></ul>
+              <ul><li>Hardware and wiring guide</li><li>Software and setup instructions</li><li>Licence information</li><li>Project source code</li></ul>
             </div>
           </div>
+          <div class="credits">
+            <p class="eyebrow">BUILT ON THE WORK OF</p>
+            <ul>
+              <li><a href="https://github.com/brad-lin/FreePSXBoot" target="_blank" rel="noopener noreferrer">FreePSXBoot</a> — starts homebrew from a memory card, no disc or mod chip</li>
+              <li><a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard</a> by dangiu — a Raspberry Pi Pico as a PS1 memory card</li>
+              <li><a href="https://github.com/Lameguy64/PSn00bSDK" target="_blank" rel="noopener noreferrer">PSn00bSDK</a> — the open PS1 programming kit WZE is written with</li>
+              <li><a href="https://github.com/hathach/tinyusb" target="_blank" rel="noopener noreferrer">TinyUSB</a> — USB MIDI on the Pico</li>
+              <li><a href="https://unirom.github.io/" target="_blank" rel="noopener noreferrer">Unirom</a> — used for the first boot tests</li>
+            </ul>
+            </div>
           <div class="status-strip"><span class="status-dot"></span><strong>PROJECT STATUS</strong><span>Groovebox 1.0 draft — further real-hardware testing and documentation in progress.</span></div>
         </div>
       </section>
@@ -168,6 +180,7 @@
     <footer class="site-footer">
       <div class="footer-top"><a class="wordmark" href="#top"><span class="mark">W</span><span>WHEN ZEN ENDS</span></a><span>AN INSTRUMENT FROM ANOTHER TIME.</span></div>
       <div class="footer-bottom"><span>WZE — PSone GROOVEBOX</span><span>MADE TO BE PLAYED.</span><a href="#top">BACK TO TOP ↑</a></div>
+      <p class="legal">An independent hobby project. Not affiliated with or endorsed by Sony. PlayStation and PSone are trademarks of Sony Interactive Entertainment. No Sony software or BIOS is included or distributed.</p>
     </footer>
   </div>
 </body>
