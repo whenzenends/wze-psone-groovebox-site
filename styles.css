@@ -23,3 +23,4 @@
 .hardware-section .status-strip{color:#33381f;border-color:#8a9a4c}.hardware-section .status-strip strong{color:#191b12}.hardware-section .status-dot{background:#191b12}
 .wiring-section{padding:90px 0 40px;border-top:1px solid var(--line)}.wiring-figure img{border:0;background:#191b12}.wiring-notes{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:16px 5vw;font-size:13px;line-height:1.7;color:var(--muted)}.wiring-notes strong{color:var(--text);font-weight:500}
 @media(max-width:850px){.wiring-notes{grid-template-columns:1fr}}
+.setup-figure{margin-top:65px}
