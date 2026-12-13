@@ -153,7 +153,7 @@
           <p class="body-copy">I have only tested this hardware and software combination with my own PSone motherboard, my RP2040-Zero board and the MIDI keyboard I built around an RP2350. That keyboard uses the same logic voltage in my setup. Compatibility with other boards, consoles or MIDI devices is not yet confirmed.</p>
         </div>
         <div class="hardware-visual">
-          <figure class="media-figure"><img src="images/rp2040-zero-in-psone.jpg" alt="The RP2040-Zero board at the front of the PSone, with jumper wires for the data lines and the power pair" loading="lazy"><figcaption>MY RP2040-ZERO, WIRED TO THE PSONE'S MEMORY-CARD SLOT. BASED ON PICOMEMCARD_RP2040-ZERO</figcaption></figure>
+          <figure class="media-figure"><img src="images/rp2040-zero-in-psone.jpg" alt="The RP2040-Zero board sitting outside the PSone, its wires running inside to the back of the memory-card slot" loading="lazy"><figcaption>MY RP2040-ZERO: SOLDERED INSIDE TO THE BACK OF THE MEMORY-CARD SLOT, BOARD KEPT OUTSIDE FOR EASY ACCESS</figcaption></figure>
           <figure class="media-figure board-under"><img src="images/psone-board-underside.jpg" alt="The underside of the PSone main board at the controller and memory-card connectors" loading="lazy"><figcaption>THE PSONE BOARD FROM BELOW, AT THE MEMORY-CARD CONNECTOR</figcaption></figure>
         </div>
       </section>
@@ -165,7 +165,7 @@
           <li><strong>Pin 3 carries 7.6 V.</strong> It would damage the board: leave it unconnected. Measure before you solder: pin 5 must read about 3.3 V with the console on.</li>
           <li><strong>Pin 5 goes to the Zero's 5V pin, not 3V3.</strong> This is my change: it lets the USB-C socket power a MIDI keyboard (at 3.3 V). With the original PicoMemcard wiring this wire goes to 3V3.</li>
           <li><strong>GP9 to GP13</strong> is PicoMemcard's RP2040-Zero pin set. Its build for the standard Pico uses different pins.</li>
-          <li>Wires go to the solder joints on the back of the main board, on the memory-card row of slot 1, not the controller row.</li>
+          <li>The wires are soldered inside the console, to the back of memory-card slot 1 (its row of joints, not the controller row). I keep the Zero outside the case so it's easy to reach for flashing and troubleshooting.</li>
         </ul>
       </section>
 
