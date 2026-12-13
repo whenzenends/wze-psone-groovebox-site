@@ -131,23 +131,20 @@
 
       <section class="hardware-section">
         <div class="hardware-copy">
-          <p class="eyebrow">A SMALL INTERFACE. A WHOLE NEW ROLE.</p>
-          <h2>Built around<br><em>real hardware.</em></h2>
-          <p class="body-copy">A Raspberry Pi Pico-based interface connects through the PSone memory-card slot. It handles the boot process and passes MIDI into the console. The musical software runs on the PlayStation itself.</p>
-          <div class="signal-flow">
-            <div><span>01</span><strong>MIDI keyboard</strong></div><b>→</b>
-            <div><span>02</span><strong>Pico interface</strong></div><b>→</b>
-            <div><span>03</span><strong>PSone</strong></div><b>→</b>
-            <div><span>04</span><strong>Audio out</strong></div>
-          </div>
+          <p class="eyebrow">THE RP2040-ZERO CONNECTION</p>
+          <h2>A small Pico<br><em>opens the door.</em></h2>
+          <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on PicoMemcard_RP2040-Zero and used the same connections. The Pico connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
+          <p class="body-copy">I’ll add a photo of my board and mark the connections I used. Please follow the project documentation and check every connection before powering anything.</p>
+          <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Before flashing the Pico from a PC over USB, disconnect the PSone 3.3 V and ground connections from the board. Do not connect the console wiring while USB is plugged in.</span></div>
+          <p class="body-copy">I have only tested this hardware and software combination with my own PSone motherboard, my RP2040-Zero board and the MIDI keyboard I built around an RP2350. That keyboard uses the same logic voltage in my setup. Compatibility with other boards, consoles or MIDI devices is not yet confirmed.</p>
         </div>
         <div class="hardware-visual">
           <div class="photo-placeholder hardware-photo">
             <span class="placeholder-cross">＋</span>
-            <strong>HARDWARE PHOTO</strong>
-            <span>Pico interface / memory-card slot</span>
+            <strong>RP2040-ZERO BOARD PHOTO</strong>
+            <span>My board with the connections I used marked</span>
           </div>
-          <div class="caption-line">FIG. 002 — THE CONNECTION</div>
+          <div class="caption-line">BASED ON PICOMEMCARD_RP2040-ZERO</div>
         </div>
       </section>
 
