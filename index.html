@@ -148,14 +148,25 @@
           <h2>A small Pico<br><em>opens the door.</em></h2>
           <p class="body-copy">WZE is built around the RP2040-Zero and the <a href="https://github.com/dangiu/PicoMemcard" target="_blank" rel="noopener noreferrer">PicoMemcard project by dangiu</a>. I based my setup on PicoMemcard_RP2040-Zero and used its data connections. The Pico connects through the PSone memory-card slot, helping launch WZE and carry MIDI into the console.</p>
           <p class="body-copy"><strong>One change from PicoMemcard:</strong> I moved the PSone's 3.3 V wire from the board's 3V3 pin to its 5V pin. That way the board's USB-C socket also carries power, so a MIDI keyboard can plug straight into it. The keyboard gets 3.3 V, not the usual 5 V: that works for my Pico-based keyboard, but many keyboards need 5 V. MIDI can also come in on a 3-wire serial link instead.</p>
-          <p class="body-copy">A labelled wiring diagram will follow. Until then, please follow the PicoMemcard documentation and check every connection before powering anything.</p>
+          <p class="body-copy">The diagram below shows every connection I made. Please also read the PicoMemcard documentation, and check every connection with a meter before powering anything.</p>
           <div class="status-strip"><span class="status-dot"></span><strong>IMPORTANT</strong><span>Never plug the board into a computer while it is wired to the PSone: the computer's 5 V would reach the console's 3.3 V supply. Disconnect the PSone 3.3 V and ground wires before flashing. A MIDI keyboard on the USB-C socket is fine.</span></div>
           <p class="body-copy">I have only tested this hardware and software combination with my own PSone motherboard, my RP2040-Zero board and the MIDI keyboard I built around an RP2350. That keyboard uses the same logic voltage in my setup. Compatibility with other boards, consoles or MIDI devices is not yet confirmed.</p>
         </div>
         <div class="hardware-visual">
-          <figure class="media-figure"><img src="images/rp2040-zero-in-psone.jpg" alt="The RP2040-Zero board on a memory-card plug in the PSone's front slot, with jumper wires for the data lines and the power pair" loading="lazy"><figcaption>MY RP2040-ZERO IN THE PSONE'S MEMORY-CARD SLOT. BASED ON PICOMEMCARD_RP2040-ZERO</figcaption></figure>
+          <figure class="media-figure"><img src="images/rp2040-zero-in-psone.jpg" alt="The RP2040-Zero board at the front of the PSone, with jumper wires for the data lines and the power pair" loading="lazy"><figcaption>MY RP2040-ZERO, WIRED TO THE PSONE'S MEMORY-CARD SLOT. BASED ON PICOMEMCARD_RP2040-ZERO</figcaption></figure>
           <figure class="media-figure board-under"><img src="images/psone-board-underside.jpg" alt="The underside of the PSone main board at the controller and memory-card connectors" loading="lazy"><figcaption>THE PSONE BOARD FROM BELOW, AT THE MEMORY-CARD CONNECTOR</figcaption></figure>
         </div>
+      </section>
+
+      <section class="wiring-section" id="wiring">
+        <p class="eyebrow">THE CONNECTIONS I MADE</p>
+        <figure class="media-figure wiring-figure"><img src="images/wiring.svg" alt="Wiring diagram: PSone memory-card slot CN101 pin 1 DATA to GP9, pin 2 CMD to GP10, pin 4 GND to GND, pin 5 3.3 V to the 5V pin, pin 6 SEL to GP11, pin 7 CLK to GP12, pin 8 ACK to GP13; pin 3 (+7.6 V) never connected; MIDI keyboard on the USB-C socket" loading="lazy"></figure>
+        <ul class="wiring-notes">
+          <li><strong>Pin 3 carries 7.6 V.</strong> It would damage the board: leave it unconnected. Measure before you solder: pin 5 must read about 3.3 V with the console on.</li>
+          <li><strong>Pin 5 goes to the Zero's 5V pin, not 3V3.</strong> This is my change: it lets the USB-C socket power a MIDI keyboard (at 3.3 V). With the original PicoMemcard wiring this wire goes to 3V3.</li>
+          <li><strong>GP9 to GP13</strong> is PicoMemcard's RP2040-Zero pin set. Its build for the standard Pico uses different pins.</li>
+          <li>Wires go to the solder joints on the back of the main board, on the memory-card row of slot 1, not the controller row.</li>
+        </ul>
       </section>
 
       <section class="content-section build-section" id="build">

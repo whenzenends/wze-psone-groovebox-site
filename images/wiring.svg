@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" font-family="DM Mono, monospace" role="img" aria-labelledby="t d">
+  <title id="t">WZE wiring: PSone memory-card slot to RP2040-Zero</title>
+  <desc id="d">CN101 pin 1 DATA to GP9, pin 2 CMD to GP10, pin 4 GND to GND, pin 5 3.3 V to the 5V pin, pin 6 SEL to GP11, pin 7 CLK to GP12, pin 8 ACK to GP13. Pin 3 (7.6 V) is never connected. The USB-C socket takes the MIDI keyboard.</desc>
+  <rect width="920" height="560" fill="#191b12" rx="4"/>
+  <!-- left: the slot -->
+  <text x="40" y="44" fill="#d6ef70" font-size="13" letter-spacing="2">PSONE MEMORY-CARD SLOT 1</text>
+  <text x="40" y="64" fill="#8f9a6a" font-size="11" letter-spacing="1">CN101, BACK OF THE MAIN BOARD</text>
+  <rect x="40" y="84" width="250" height="400" fill="none" stroke="#d6ef70" stroke-width="1.5"/>
+  <!-- right: the Zero -->
+  <text x="610" y="44" fill="#d6ef70" font-size="13" letter-spacing="2">RP2040-ZERO</text>
+  <text x="610" y="64" fill="#8f9a6a" font-size="11" letter-spacing="1">RUNNING WZE LINK</text>
+  <rect x="610" y="84" width="270" height="400" fill="none" stroke="#d6ef70" stroke-width="1.5"/>
+
+  <g font-size="14">
+    <!-- rows: y = 120 + i*46 -->
+    <g fill="#eeeae0">
+      <text x="58" y="125">1</text><text x="88" y="125">DATA</text>
+      <text x="58" y="171">2</text><text x="88" y="171">CMD</text>
+      <text x="58" y="217" fill="#e07a5f">3</text><text x="88" y="217" fill="#e07a5f">+7.6 V</text>
+      <text x="58" y="263">4</text><text x="88" y="263">GND</text>
+      <text x="58" y="309">5</text><text x="88" y="309">+3.3 V</text>
+      <text x="58" y="355">6</text><text x="88" y="355">SEL / ATT</text>
+      <text x="58" y="401">7</text><text x="88" y="401">CLK</text>
+      <text x="58" y="447">8</text><text x="88" y="447">ACK</text>
+    </g>
+    <g fill="#eeeae0" text-anchor="end">
+      <text x="862" y="125">GP9</text>
+      <text x="862" y="171">GP10</text>
+      <text x="862" y="263">GND</text>
+      <text x="862" y="309">5V pin</text>
+      <text x="862" y="355">GP11</text>
+      <text x="862" y="401">GP12</text>
+      <text x="862" y="447">GP13</text>
+    </g>
+    <!-- connector dots -->
+    <g fill="#d6ef70">
+      <circle cx="290" cy="120" r="4"/><circle cx="290" cy="166" r="4"/><circle cx="290" cy="258" r="4"/>
+      <circle cx="290" cy="304" r="4"/><circle cx="290" cy="350" r="4"/><circle cx="290" cy="396" r="4"/><circle cx="290" cy="442" r="4"/>
+      <circle cx="610" cy="120" r="4"/><circle cx="610" cy="166" r="4"/><circle cx="610" cy="258" r="4"/>
+      <circle cx="610" cy="304" r="4"/><circle cx="610" cy="350" r="4"/><circle cx="610" cy="396" r="4"/><circle cx="610" cy="442" r="4"/>
+    </g>
+    <!-- wires -->
+    <g stroke="#eeeae0" stroke-width="2" fill="none">
+      <line x1="294" y1="120" x2="606" y2="120"/>
+      <line x1="294" y1="166" x2="606" y2="166"/>
+      <line x1="294" y1="258" x2="606" y2="258"/>
+      <line x1="294" y1="350" x2="606" y2="350"/>
+      <line x1="294" y1="396" x2="606" y2="396"/>
+      <line x1="294" y1="442" x2="606" y2="442"/>
+    </g>
+    <line x1="294" y1="304" x2="606" y2="304" stroke="#d6ef70" stroke-width="3"/>
+    <!-- never connect -->
+    <g stroke="#e07a5f" stroke-width="2"><line x1="300" y1="206" x2="316" y2="222"/><line x1="316" y1="206" x2="300" y2="222"/></g>
+    <text x="330" y="218" fill="#e07a5f" font-size="12">NEVER CONNECT</text>
+    <!-- labels on wires -->
+    <text x="450" y="112" fill="#8f9a6a" font-size="11" text-anchor="middle">card → console</text>
+    <text x="450" y="296" fill="#d6ef70" font-size="11" text-anchor="middle">powers the Zero (see note)</text>
+    <text x="450" y="434" fill="#8f9a6a" font-size="11" text-anchor="middle">card → console</text>
+  </g>
+
+  <!-- USB-C and serial -->
+  <g font-size="12">
+    <rect x="640" y="500" width="210" height="34" fill="none" stroke="#8f9a6a" stroke-dasharray="4 3"/>
+    <text x="745" y="522" fill="#eeeae0" text-anchor="middle">USB-C → MIDI KEYBOARD</text>
+    <text x="40" y="512" fill="#8f9a6a">OPTIONAL: SERIAL MIDI IN ON GP1 (3.3 V LOGIC)</text>
+    <text x="40" y="534" fill="#8f9a6a">PIN NUMBERS AS PRINTED ON THE PSONE BOARD (CN101: 1 … 8)</text>
+  </g>
+</svg>
